@@ -1,0 +1,59 @@
+,disaster_id,name,type,status,date_created,date_end,country,url
+0,51066,Tropical Cyclone Emnati - Feb 2022,Tropical Cyclone,past,2022-02-16T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/51066
+4,17826,Tropical Storm Chedza - Jan 2015,Tropical Cyclone,past,2015-01-15T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/17826
+5,11906,Tropical Cyclone Felleng - Jan 2013,Flash Flood,past,2013-01-28T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/11906
+6,10064,Tropical Cyclone Giovanna - Feb 2012,Flood,past,2012-02-14T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/10064
+7,6859,Madagascar: Cyclone Bingiza - Feb 2011,Tropical Cyclone,past,2011-02-14T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/6859
+8,6747,Madagascar: Cyclone Hubert - Mar 2010,Storm Surge,past,2010-03-12T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/6747
+9,6656,Madagascar: Floods - Jan 2003,Flood,past,2003-01-23T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/6656
+10,6654,Southern Africa: Cyclone Favio - Feb 2007,Tropical Cyclone,past,2007-02-21T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/6654
+11,6607,Madagascar: Cyclone Gretelle - Jan 1997,Tropical Cyclone,past,1997-01-01T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/6607
+13,5252,Madagascar: Cyclone - Mar 1994,Tropical Cyclone,past,1994-03-15T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/5252
+14,5205,Madagascar: Cyclone Boloeste - Feb 2006,Tropical Cyclone,past,2006-02-10T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/5205
+15,4936,Madagascar: Tropical Cyclone Hary - Mar 2002,Tropical Cyclone,past,2002-03-12T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/4936
+16,6441,Madagascar: Cyclone Bondo - Dec 2006,Tropical Cyclone,past,2006-12-25T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/6441
+17,6097,Madagascar: Cyclone Ivan - Feb 2008,Tropical Cyclone,past,2008-02-18T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/6097
+18,5673,Madagascar: Cyclone Eline and Gloria - Feb 2000,Tropical Cyclone,past,2000-02-22T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/5673
+19,5617,Madagascar: Cyclone - Mar 1986,Tropical Cyclone,past,1986-03-23T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/5617
+21,51018,Madagascar: Floods and Landslides - Jan 2022,Flood,past,2022-01-17T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/51018
+22,51486,Tropical Cyclone Freddy - Feb 2023,Tropical Cyclone,past,2023-02-17T16:37:22+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/51486
+24,52304,Tropical Cyclone Honde - Feb 2025,Tropical Cyclone,ongoing,2025-03-04T07:50:11+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/52304
+25,52306,Tropical Cyclone Jude - Mar 2025,Tropical Cyclone,ongoing,2025-03-10T19:09:44+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/52306
+26,49858,Madagascar: Floods - Jan 2020,Flood,past,2020-01-21T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/49858
+27,51016,Tropical Storm Ana - Jan 2022,Tropical Cyclone,past,2022-01-22T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/51016
+28,17696,Southern Africa: Floods - Jan 2015,Flood,past,2015-01-13T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/17696
+30,12308,Madagascar: Locusts - Mar 2013,Insect Infestation,past,2013-03-26T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/12308
+31,12078,Tropical Cyclone Haruna - Feb 2013,Flash Flood,past,2013-02-22T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/12078
+32,6595,Madagascar: Tropical Cyclone Manou - May 2003,Tropical Cyclone,past,2003-05-12T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/6595
+34,5254,Madagascar: Cyclone Elita - Feb 2004,Tropical Cyclone,past,2004-02-04T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/5254
+35,5200,Madagascar: Tropical Cyclone Kesiny - May 2002,Tropical Cyclone,past,2002-05-10T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/5200
+36,5154,Madagascar: Tropical Storm Eric - Jan 2009,Tropical Cyclone,past,2009-01-22T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/5154
+37,5035,Madagascar: Cyclone Bonita - Mar 1996,Tropical Cyclone,past,1996-03-01T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/5035
+38,5997,Madagascar: Cyclone - Feb 1984,Tropical Cyclone,past,1984-02-16T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/5997
+39,5862,Madagascar: Cyclone - Jan 1990,Tropical Cyclone,past,1990-01-12T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/5862
+40,5780,Madagascar: Cyclone Hudah - Apr 2000,Tropical Cyclone,past,2000-04-03T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/5780
+41,5770,Madagascar: Locusts - May 1997,Insect Infestation,past,1997-05-01T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/5770
+42,6425,Madagascar: Cyclone Gafilo - Mar 2004,Tropical Cyclone,past,2004-03-08T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/6425
+43,6265,Madagascar: Drought - Jun 2000,Drought,past,2000-06-07T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/6265
+44,47028,Madagascar: Measles Outbreak - Oct 2018,Epidemic,past,2018-10-26T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/47028
+45,44899,Tropical Cyclone Berguitta - Jan 2018,Tropical Cyclone,past,2018-01-16T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/44899
+47,51086,Tropical Cyclone Gombe - Mar 2022,Tropical Cyclone,past,2022-03-07T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/51086
+48,44149,Madagascar: Plague Outbreak - Sep 2017,Epidemic,past,2017-09-13T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/44149
+50,51939,Tropical Cyclone Gamane - Mar 2024,Tropical Cyclone,past,2024-03-28T13:39:27+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/51939
+52,46459,Madagascar: Drought - 2018-2025,Drought,ongoing,2018-08-30T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/46459
+53,51039,Tropical Cyclone Batsirai - Feb 2022,Tropical Cyclone,past,2022-02-02T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/51039
+54,10180,Tropical Storm Irina - Mar 2012,Tropical Cyclone,past,2012-03-05T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/10180
+55,6609,Madagascar: Cyclone - Jan 1994,Tropical Cyclone,past,1994-01-31T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/6609
+56,6462,Madagascar: Tropical Cyclone Fanele - Jan 2009,Tropical Cyclone,past,2009-01-20T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/6462
+57,6446,Madagascar: Rift Valley Fever Outbreak - Jul 2008,Epidemic,past,2008-07-14T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/6446
+58,6236,Madagascar: Tropical Cyclone Jade - Apr 2009,Tropical Cyclone,past,2009-04-07T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/6236
+60,5936,Madagascar: Cyclone Indlala - Mar 2007,Tropical Cyclone,past,2007-03-16T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/5936
+61,5832,Madagascar: Cyclone Clovis - Jan 2007,Tropical Cyclone,past,2007-01-03T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/5832
+62,5788,Madagascar: Torrential Rains - Jan 1987,Severe Local Storm,past,1987-01-07T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/5788
+63,5641,Madagascar: Floods - Mar 2005,Flood,past,2005-03-15T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/5641
+64,4899,Madagascar: Tropical Storm Cyprien - Jan 2002,Tropical Cyclone,past,2002-01-04T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/4899
+65,47733,Tropical Cyclone Idai - Mar 2019,Flash Flood,past,2019-03-06T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/47733
+66,46689,Madagascar: Plague Outbreak - Sep 2018,Epidemic,past,2018-09-21T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/46689
+67,44809,Tropical Cyclone Ava - Jan 2018,Tropical Cyclone,past,2018-01-04T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/44809
+68,40889,Tropical Cyclone Enawo - Mar 2017,Flood,past,2017-03-03T00:00:00+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/40889
+69,51450,Tropical Cyclone Cheneso - Jan 2023,Flood,past,2023-01-24T12:55:02+00:00,,Madagascar,https://reliefweb.int/taxonomy/term/51450
